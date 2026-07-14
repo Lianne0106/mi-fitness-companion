@@ -1,0 +1,20 @@
+# OS files
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+
+# Personal data — never commit
+*.db
+*.db-shm
+*.db-wal
+data/health-status.md
+
+# Secrets
+*.token
+.env
+openclaw.json
+
+# IDE
+.vscode/
+.idea/
